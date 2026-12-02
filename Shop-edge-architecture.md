@@ -13,7 +13,7 @@
 
 ### Crown provisioning status
 
-The branded address currently redirects to Adobe. The Worker now has a Crown-specific origin credential, `AEM_TOKEN_SCG_CROWN`. In the December 2 check, the published origin returned 200 with that credential and 401 without it. The visitor access policy for a branded reverse proxy is still to be selected.
+The branded address currently redirects to Adobe. The Worker now has a Crown-specific origin credential, `AEM_TOKEN_SCG_CROWN`. In the December 2 check, the published origin returned 200 with that credential and 401 without it. The December 2 Sidekick test used a non-caching pass-through on the exact Crown hostname with the shared origin credential disabled. With Crown registered in Edge Sidekick and the custom host configured and trusted, the toolbar recognized the signed-in author. The WP 3200 document returned 200 on Adobe and 401 on the branded hostname. The Worker received no visitor site credential on the branded request. The test settings were removed. Use the redirect for demos that rely on Adobe sign-in.
 
 ### Initial setup for a maintainer
 
