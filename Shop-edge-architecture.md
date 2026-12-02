@@ -11,6 +11,10 @@
 | Adobe Edge Delivery Services | Published pages, storefront code and site access | [Published Crown origin](https://crown--scg-crown--blueacorninc.aem.live/) · [Crown storefront branch](https://github.com/BlueAcornInc/shop/tree/crown) |
 | Document Authoring and Commerce | Authored content in `blueacorninc/scg-crown` and product data in Sandbox 1, US view `crown_poc_us` | [Authoring root](https://da.live/#/blueacorninc/scg-crown) · [Environment map](https://github.com/BlueAcornInc/scg-crown#environment-map) |
 
+### Crown provisioning status
+
+The branded address currently redirects to Adobe. The Worker now has a Crown-specific origin credential, `AEM_TOKEN_SCG_CROWN`. In the December 2 check, the published origin returned 200 with that credential and 401 without it. The visitor access policy for a branded reverse proxy is still to be selected.
+
 ### Initial setup for a maintainer
 
 1. Publish an EDS live origin and verify a product link there. Identify the audience and sign-in requirements.
