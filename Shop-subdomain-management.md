@@ -23,4 +23,6 @@ Enter only the label. The workflow accepts a published `.aem.live` root with no 
 
 ### Crown access on phones and tablets
 
-Crown currently redirects to protected Adobe EDS. Authors can open [Crown preview](https://crown--scg-crown--blueacorninc.aem.page/) with Sidekick. For the email-based reviewer flow, enable Cloudflare Access on the exact Crown hostname and configure the app audience on the Worker. The [Shop reviewer setup and rollback instructions](https://github.com/BlueAcornInc/shop/blob/main/docs/cloudflare.md#crown-reviewer-sign-in) cover both steps. An anonymous redirect to Adobe means the original mode is active. A Cloudflare email challenge means the Access policy is active. Complete the PIN and load a product on the branded hostname to verify the full path.
+Open [Build My Truck](https://crown.blueacornici.shop/build-my-truck) on a phone, tablet or desktop. Enter your approved work email and use the PIN from Cloudflare. The **Crown sandbox reviewers** policy includes Doug, Tera, Patrick, Tyler, Gary and Scott. The application is scoped to the Crown hostname and uses an eight-hour session. Authors can open [Crown preview](https://crown--scg-crown--blueacorninc.aem.page/) with Sidekick.
+
+To change who can sign in, edit the named policy in Cloudflare One. The GitHub front-door action manages the destination. [Shop reviewer setup and rollback instructions](https://github.com/BlueAcornInc/shop/blob/main/docs/cloudflare.md#crown-reviewer-sign-in)
