@@ -20,3 +20,7 @@ Enter only the label. The workflow accepts a published `.aem.live` root with no 
 4. If the address opens but the SKU or price is wrong, check the Crown store view and the published Commerce configuration. Re-running the mapping deploys the same destination.
 
 [How Shop routing works](Shop-edge-architecture) · [Crown environment map](https://github.com/BlueAcornInc/scg-crown#environment-map)
+
+### Crown access on phones and tablets
+
+Crown currently redirects to protected Adobe EDS. Authors can open [Crown preview](https://crown--scg-crown--blueacorninc.aem.page/) with Sidekick. For the email-based reviewer flow, enable Cloudflare Access on the exact Crown hostname and configure the app audience on the Worker. The [Shop reviewer setup and rollback instructions](https://github.com/BlueAcornInc/shop/pull/11/files) cover both steps. An anonymous redirect to Adobe means the original mode is active. A Cloudflare email challenge means the Access policy is active. Complete the PIN and load a product on the branded hostname to verify the full path.
